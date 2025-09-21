@@ -9,7 +9,7 @@ import SwiftUI
 
 struct OrderView: View {
     @EnvironmentObject var order: Order
-    
+
     var body: some View {
         NavigationStack {
             List {
@@ -23,7 +23,7 @@ struct OrderView: View {
                     }
                     .onDelete(perform: deleteItems)
                 }
-                
+
                 Section {
                     NavigationLink("Place Order") {
                         CheckoutView()
@@ -38,7 +38,7 @@ struct OrderView: View {
             }
         }
     }
-    
+
     func deleteItems(at offsets: IndexSet) {
         order.items.remove(atOffsets: offsets)
     }

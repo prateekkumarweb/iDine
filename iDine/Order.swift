@@ -6,8 +6,8 @@
 //  Copyright © 2019 Hacking with Swift. All rights reserved.
 //
 
-import SwiftUI
 internal import Combine
+import SwiftUI
 
 class Order: ObservableObject {
     @Published var items = [MenuItem]()
